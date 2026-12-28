@@ -11,7 +11,7 @@ Public case studies showcasing product thinking, analytical methods, and full-st
 | --- | --- | --- |
 | [DataMind · AI Data Analyst](https://github.com/wauprianto/DataMind-Showcase) | AI-assisted analytics, reproducible data workflows | Python, FastAPI, DuckDB, Next.js |
 | [StatLab · Statistical Analysis](https://github.com/wauprianto/StatLab-Showcase) | Applied statistics and interpretable reporting | Statistics, React, TypeScript, Python |
-| [NexaFinance · Finance Analytics](https://github.com/wauprianto/NexaFinance-Showcase) | Financial analytics, budgeting and product engineering | React, TypeScript, Node.js, PostgreSQL |
+| [Kayvo · Personal Finance](https://github.com/wauprianto/Kayvo-Showcase) | Liquid Glass, multi-wallet analytics, budgeting and product engineering | React, TypeScript, Node.js, PostgreSQL |
 
 ## Selected public work
 
