@@ -54,6 +54,12 @@ I prioritize clear assumptions, reproducible results, honest limitations and bui
 
 Currently developing statistical and data products, explainable analytics and responsive full-stack applications.
 
+## Open-source contribution & community support
+
+My goal is to make reusable statistical methods and learning examples easier to understand, verify and improve. I am preparing an open-source maintenance roadmap focused on clear documentation, reproducible examples and meaningful tests.
+
+Read the [community support plan](SPONSORSHIP.md) for planned milestones and launch requirements. Sponsorship is not yet announced as active; the flagship application source and private data remain separate.
+
 ---
 
 [Explore all public repositories](https://github.com/wauprianto?tab=repositories)
