@@ -1,36 +1,56 @@
-<h1 align="center">Hi, I'm Prian</h1>
-<p align="center"><strong>Data Analytics · Applied Statistics · AI Applications · Full-Stack Development</strong></p>
+<div align="center">
 
-I build data-driven applications that combine statistical reasoning, clear visualizations and practical software engineering. My current focus is reproducible analysis, useful analytics dashboards and responsible AI integration.
+# Hi, I'm Prian
+
+**Data Analytics · Applied Statistics · Machine Learning · Full-Stack Development**
+
+I build data-driven products that turn datasets into interpretable evidence, useful visualizations and practical workflows.
+
+[Flagship projects](#flagship-projects) · [Selected public work](#selected-public-work) · [Technical toolkit](#technical-toolkit)
+
+</div>
+
+---
 
 ## Flagship projects
 
-Public case studies showcasing product thinking, analytical methods, and full-stack engineering. The application implementations remain private.
+Public case studies with synthetic examples, product workflows and documented analytical methods. Application source and private account data are kept separate.
 
-| Project | Focus | Skills demonstrated |
+| Product | What it demonstrates | Explore |
 | --- | --- | --- |
-| [DataMind · AI Data Analyst](https://github.com/wauprianto/DataMind-Showcase) | AI-assisted analytics, reproducible data workflows | Python, FastAPI, DuckDB, Next.js |
-| [StatLab · Statistical Analysis](https://github.com/wauprianto/StatLab-Showcase) | Applied statistics and interpretable reporting | Statistics, React, TypeScript, Python |
-| [Kayvo · Personal Finance](https://github.com/wauprianto/Kayvo-Showcase) | Liquid Glass, multi-wallet analytics, budgeting and product engineering | React, TypeScript, Node.js, PostgreSQL |
+| **DataMind — AI Data Analyst** | V2 Statistical Lab, reproducible dataset versions, Ridge evaluation, interactive dashboards, rule-based Copilot and private Developer workspace. | [Showcase](https://github.com/wauprianto/DataMind-Showcase) · [Retail case study](https://github.com/wauprianto/DataMind-Showcase/blob/main/CASE_STUDY.md) |
+| **StatLab — Statistical Research Studio** | Flow / Analyze / Journal, 48 browser and 11 local Python base methods, research frontier labs and project checkpoints. | [Showcase](https://github.com/wauprianto/StatLab-Showcase) · [Synthetic demo](https://statlab-demo.vercel.app/?demo=1) · [Welch case study](https://github.com/wauprianto/StatLab-Showcase/blob/main/CASE_STUDY.md) |
+| **Kayvo — Personal Finance Analytics** | Sapphire and Pearl Glass UI, multi-wallet bookkeeping, budgets, simulations, shared expenses and offline-aware UX. | [Showcase](https://github.com/wauprianto/Kayvo-Showcase) · [Synthetic demo](https://nexa-finance-project2.vercel.app/?demo=1) · [Budget case study](https://github.com/wauprianto/Kayvo-Showcase/blob/main/CASE_STUDY.md) |
+
+**Portfolio refresh: December 2026.** Public demos use synthetic data. DataMind's full Developer application is access-restricted; no public demo URL is listed. Project documentation distinguishes available features from restricted or planned access.
 
 ## Selected public work
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| [UJI A/B Testing](https://github.com/wauprianto/uji-ab-testing) | Experiment analysis, hypothesis tests, power analysis | React, JavaScript, Supabase |
+| [UJI A/B Testing](https://github.com/wauprianto/uji-ab-testing) | Experiment analysis, hypothesis tests and power | React, JavaScript, Supabase |
 | [Air Quality Dashboard](https://github.com/wauprianto/Dashboard_Air_Quality_Wanshouxigong) | Time-series EDA and environmental analytics | Python, Streamlit, pandas |
 | [Breast Cancer ML Dashboard](https://github.com/wauprianto/Dashboard_breast_cancer) | Educational classification and model evaluation | Python, scikit-learn, Streamlit |
-| [Motion Studio](https://github.com/wauprianto/Motion-Studio.) | Browser computer vision and gesture-driven interaction | React, MediaPipe, Tone.js |
+| [Motion Studio](https://github.com/wauprianto/Motion-Studio.) | Gesture-driven browser interaction | React, MediaPipe, Tone.js |
 
-## Toolkit
+## Technical toolkit
 
-- **Analytics:** Python, R, SQL, pandas, NumPy, statistical testing and data visualization
-- **Machine learning:** scikit-learn, SciPy, statsmodels, interpretable models
-- **Engineering:** React, TypeScript, Node.js, Express, Next.js, FastAPI, PostgreSQL and Supabase
-- **Workflow:** Git, Docker, reproducibility, clear documentation and verification
+| Discipline | Tools and practices |
+| --- | --- |
+| Data analysis | Python, R, SQL, pandas, NumPy, DuckDB, visualization |
+| Statistics & ML | SciPy, statsmodels, scikit-learn, inference, model evaluation, diagnostics |
+| Frontend | React, TypeScript, Next.js, Vite, interactive charts, accessible UI |
+| Backend & data | FastAPI, Node.js, Express, PostgreSQL, Supabase |
+| Engineering | Git, Docker, testing, CI/CD and reproducible documentation |
 
-## Currently building
+## How I approach a project
 
-Data analysis tooling, statistical workspaces and practical full-stack apps. Flagship case studies are public; proprietary application source and production data remain private. Illustrative examples in the showcases use synthetic data.
+**Data quality → method selection → analysis → validation → communication.**
 
-[Explore my public repositories](https://github.com/wauprianto?tab=repositories)
+I prioritize clear assumptions, reproducible results, honest limitations and building interfaces that help people understand what the numbers mean.
+
+Currently developing statistical and data products, explainable analytics and responsive full-stack applications.
+
+---
+
+[Explore all public repositories](https://github.com/wauprianto?tab=repositories)
