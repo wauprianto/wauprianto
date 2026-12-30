@@ -6,9 +6,39 @@
 
 I build data-driven products that turn datasets into interpretable evidence, useful visualizations and practical workflows.
 
-[Flagship projects](#flagship-projects) · [Selected public work](#selected-public-work) · [Technical toolkit](#technical-toolkit)
+[Open source](#open-source) · [Flagship projects](#flagship-projects) · [Selected public work](#selected-public-work) · [Technical toolkit](#technical-toolkit) · [Sponsor](https://github.com/sponsors/wauprianto)
 
 </div>
+
+---
+
+## Open source
+
+I maintain open-source tools for Indonesian data
+processing and reproducible statistical analysis.
+
+Saya mengembangkan perangkat open source untuk
+pengolahan data Indonesia dan analisis statistika
+yang dapat direproduksi.
+
+| Project | Description | Resources |
+| --- | --- | --- |
+| [**StatCore**](https://github.com/wauprianto/StatCore) | Statistical inference, numerical validation and reproducible analysis with Python and TypeScript. | [Studio](https://statcore-studio.vercel.app/) · [PyPI](https://pypi.org/project/statcore-labs/) · [npm](https://www.npmjs.com/package/@wauprianto/statcore) |
+| [**IndoDataKit**](https://github.com/wauprianto/IndoDataKit) | Indonesian data cleaning, regional code mapping, survey processing and CSV validation. | [English](https://github.com/wauprianto/IndoDataKit) · [Indonesia](https://github.com/wauprianto/IndoDataKit/blob/main/README.id.md) |
+
+### Support my work
+
+If these tools help your research, studies or projects,
+consider supporting their continued development.
+
+Jika proyek ini membantu penelitian, pembelajaran,
+atau pekerjaan Anda, dukungan Anda akan membantu
+pengembangannya secara berkelanjutan.
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-%40wauprianto-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/wauprianto)
+
+Bug reports, documentation improvements and
+contributions are always welcome.
 
 ---
 
